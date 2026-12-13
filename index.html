@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Crackers | Festival of Lights</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#" class="logo">🎆 Sri Crackers</a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <button class="cart-btn" onclick="toggleCart()">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </button>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">✨ Celebrate Every Moment ✨</span>
+        <h1>Light Up Your<br><span>Celebrations!</span></h1>
+        <p>Welcome to Sri Crackers. Make your festivals colorful and memorable with us!</p>
+        <a href="#products" class="main-btn">Explore Products 🎆</a>
+    </div>
+</section>
+
+<section class="categories">
+    <h2>Our Collections</h2>
+    <div class="category-list">
+        <button onclick="filterProducts('All')">All</button>
+        <button onclick="filterProducts('Sparklers')">Sparklers</button>
+        <button onclick="filterProducts('Flower Pots')">Flower Pots</button>
+        <button onclick="filterProducts('Fountains')">Fountains</button>
+        <button onclick="filterProducts('Gift Boxes')">Gift Boxes</button>
+    </div>
+</section>
+
+<section class="products" id="products">
+    <h2>Our Crackers Collection 🎇</h2>
+    <p class="section-desc">Choose your favorite products</p>
+
+    <input type="text" id="search" placeholder="Search products..." oninput="searchProducts()">
+
+    <div class="product-grid" id="product-list"></div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Sri Crackers</h2>
+    <p>
+        Sri Crackers brings joy and happiness to your celebrations.
+        Explore our product collection and make every special occasion memorable.
+        We are committed to responsible sales and customer satisfaction.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Have questions about our products? Get in touch with us!</p>
+    <p>📍 Tamil Nadu, India</p>
+    <button onclick="orderOnWhatsApp()">Order on WhatsApp 💬</button>
+</section>
+
+<div class="cart-panel" id="cart-panel">
+    <div class="cart-header">
+        <h2>🛒 Your Cart</h2>
+        <button onclick="toggleCart()">✖</button>
+    </div>
+    <div id="cart-items"></div>
+    <h3 id="cart-total">Total: ₹0</h3>
+    <button class="checkout-btn" onclick="orderOnWhatsApp()">
+        Order via WhatsApp
+    </button>
+</div>
+
+<footer>
+    <p>© 2026 Sri Crackers. All Rights Reserved.</p>
+    <p>Celebrate Responsibly 🎆</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
